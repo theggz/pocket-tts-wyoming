@@ -192,6 +192,6 @@ Prefix trimming is streaming-aware: the server buffers only the beginning of the
 - **🔄 Last Run**: 2026-01-20 00:30:58 UTC
 - **Last Upstream SHA**: 6f9dd250c24ee85cecc5587902a684f0d82b2a0d 
 ## 📅 Release Status
-- **⏳ Last Build On**: 2026-12-07 06:03:01 UTC
-- **🔄 Last Run**: 2026-12-07 06:03:01 UTC
+- **⏳ Last Build On**: 2026-12-08 09:42:51 UTC
+- **🔄 Last Run**: 2026-12-08 09:42:51 UTC
 - **Last Upstream SHA**: e6d97d446bb145d0f188088e8f589753354ffe09
